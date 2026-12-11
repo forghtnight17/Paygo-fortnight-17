@@ -24,13 +24,13 @@ export default function PaymentPage() {
   }, [router])
 
   const handleCopyAmount = () => {
-    navigator.clipboard.writeText("8,700")
+    navigator.clipboard.writeText("7,250")
     setCopiedAmount(true)
     setTimeout(() => setCopiedAmount(false), 2000)
   }
 
   const handleCopyAccountNumber = () => {
-    navigator.clipboard.writeText("0990854932")
+    navigator.clipboard.writeText("6469476821")
     setCopiedAccount(true)
     setTimeout(() => setCopiedAccount(false), 2000)
   }
@@ -76,7 +76,7 @@ export default function PaymentPage() {
             <div>
               <p className="text-gray-700 mb-1">Amount</p>
               <div className="flex items-center justify-between">
-                <p className="font-bold">NGN 8,700</p>
+                <p className="font-bold">NGN 7,250</p>
                 <button
                   onClick={handleCopyAmount}
                   className="bg-orange-400 text-white px-3 py-1 rounded text-sm"
@@ -89,7 +89,7 @@ export default function PaymentPage() {
             <div>
               <p className="text-gray-700 mb-1">Account Number</p>
               <div className="flex items-center justify-between">
-                <p className="font-bold">0990854932</p>
+                <p className="font-bold">6469476821</p>
                 <button
                   onClick={handleCopyAccountNumber}
                   className="bg-orange-400 text-white px-3 py-1 rounded text-sm"
@@ -101,12 +101,12 @@ export default function PaymentPage() {
 
             <div>
               <p className="text-gray-700 mb-1">Bank Name</p>
-              <p className="font-bold">MOMO PSB NG</p>
+              <p className="font-bold">MONIE POINT</p>
             </div>
 
             <div>
               <p className="text-gray-700 mb-1">Account Name</p>
-              <p className="font-bold">JOHN AKINMUSERE</p>
+              <p className="font-bold">TOWOLAWI OLAOLUWA</p>
             </div>
           </div>
 
